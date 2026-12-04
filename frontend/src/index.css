@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #060A1F;
+  --color-navy-900: #0A1030;
+  --color-navy-800: #121A45;
+  --color-snap-purple: #7C3AED;
+  --color-snap-blue: #3B82F6;
+  --color-snap-pink: #EC4899;
+}
+
+body {
+  background-color: #060A1F;
+  color: white;
+  font-family: Inter, system-ui, sans-serif;
+}
